@@ -1,4 +1,4 @@
-# GitOps & Infrastructure as Code — Öğrenme Günlüğü
+# GitOps ve Kod Olarak Altyapı • Öğrenme Günlüğü
 
 ![status](https://img.shields.io/badge/durum-aktif-brightgreen)
 ![license](https://img.shields.io/badge/lisans-MIT-blue)
